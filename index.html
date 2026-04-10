@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>مدبر | إدارة أموالك بذكاء</title>
+</head>
+<body>
+
+    <!-- sidebar -->
+     <div id="sidebar">
+  <div class="sidebar-container">
+    <div class="logo">
+      <div class="logo-flex">
+        <div class="logo-icon">
+          <img src="./images/icons/coins-solid-full.png" alt="logo"></img>
+        </div>
+        <div class="logo-text">
+          <h1>مدبّر</h1>
+          <p>إدارة أموالك بذكاء</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="main-nav">
+      <ul>
+        <li class="active">
+          <span>
+            <img src="images/icons/house-solid-full.png" alt="icon"></img>
+            <span class="text" style="border: none;">الصفحة الرئيسية</span>
+          </span>
+        </li>
+        <li>
+          <span>
+            <img src="images/icons/arrow-right-arrow-left-solid-full.png" alt="icon"></img>
+            <span class="text">المعاملات</span>
+          </span>
+        </li>
+        <li>
+          <span>
+            <img src="images/icons/chart-pie-solid-full.png" alt="icon"></img>
+            <span class="text">الميزانيات</span>
+          </span>
+        </li>
+        <li>
+          <span>
+            <img src="images/icons/piggy-bank-solid.png" alt="icon"></img>
+            <span class="text">المدخرات</span>
+          </span>
+        </li>
+        <li>
+          <span>
+            <img src="images/icons/file-invoice-dollar-solid-full.png" alt="icon"></img>
+            <span class="text">الفواتير الشهرية</span>
+          </span>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="quick-actions">
+      <h3>إجراءات سريعة</h3>
+      <button class="action-btn">
+        <div class="icon blue">
+            <img src="images/icons/paper-plane-solid-full.png" alt="icon">
+        </div>
+        <span>إرسال أموال</span>
+      </button>
+      <button class="action-btn">
+        <div class="icon green">
+            <img src="images/icons/plus-solid-full.png" alt="icon">
+        </div>
+        <span>إضافة أموال</span>
+      </button>
+      <button class="action-btn">
+        <div class="icon purple">
+            <img src="images/icons/receipt-solid-full.png" alt="icon">
+        </div>
+        <span>دفع فاتورة</span>
+      </button>
+      <button class="action-btn">
+        <div class="icon orange">
+            <img src="images/icons/chart-line-solid-full.png" alt="icon">
+        </div>
+        <span>استثمار</span>
+      </button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- main -->
+<div id="main-content">
+<!-- header -->
+  <div id="header">
+    <div class="header-bg"></div>
+    <div class="header-container">
+      <div class="header-left">
+        <div class="header-logo">
+          <img src="images/icons/coins-solid-full.png" alt="logo">
+        </div>
+        <div class="header-title">
+          <h1>مدبّر</h1>
+          <p>إدارة أموالك بذكاء</p>
+        </div>
+        <div class="status desktop-status">
+          <span class="dot"></span>
+          <span>متصل</span>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="header-actions">
+          <button class="icon-btn">
+            <img src="images/icons/magnifying-glass-solid-full.png" alt="icon">
+          </button>
+          <button class="icon-btn notification">
+            <img src="images/icons/bell-regular-full.png" alt="icon">
+            <span class="badge">2</span>
+          </button>
+        </div>
+
+        <div class="profile">
+          <div class="profile-text">
+            <p class="name">سيف أسامة</p>
+            <p class="role">حساب مميز</p>
+          </div>
+          <img src="images/avatar-1.jpg" alt="user">
+        </div>
+      </div>
+
+      <!-- MOBILE STATUS -->
+      <div class="status mobile-status">
+        <span class="dot"></span>
+        <span>متصل</span>
+      </div>
+    </div>
+  </div>
+
+
+<!-- cards -->
+<div id="summary-cards">
+
+  <!-- CARD -->
+  <div class="card-current">
+    <div class="card-top">
+      <p class="labels">الرصيد الحالي</p>
+      <p class="value">8,450 جنية</p>
+    </div>
+
+    <div class="card-bottom up">
+      <svg viewBox="0 0 384 512" class="arrow">
+        <path fill="currentColor"
+        d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/>
+      </svg>
+      <span class="percent">+2.5%</span>
+    </div>
+  </div>
+
+  <!-- CARD -->
+  <div class="card-income">
+    <div class="card-top">
+      <p class="labels">الدخل</p>
+      <p class="value">15,000 جنية</p>
+    </div>
+    <div class="card-bottom up">
+      <svg viewBox="0 0 384 512" class="arrow">
+        <path fill="currentColor"
+        d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/>
+      </svg>
+      <span class="percent">+8.2%</span>
+    </div>
+  </div>
+
+  <!-- CARD -->
+  <div class="card-bills">
+    <div class="card-top">
+      <p class="labels">المصروفات</p>
+      <p class="value">10,000 جنية</p>
+    </div>
+    <div class="card-bottom down">
+      <svg viewBox="0 0 384 512" class="arrow">
+        <path fill="currentColor"
+        d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+      </svg>
+      <span class="percent">-1.2%</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- dashboard -->
+<div class="dashboard">
+
+<div class="activities-card">
+  <h3 class="title">الأنشطة الحديثة</h3>
+  <div class="activities">
+    <!-- Item 1 -->
+    <div class="activity blue">
+      <div class="icon">
+        <img src="images/icons/user-plus-solid-full.png" alt="icon">
+      </div>
+      <div class="content">
+        <div class="row-top">
+          <h4>إنشاء حساب توفير جديد</h4>
+          <span class="tag">حساب</span>
+        </div>
+        <p>تم إنشاء حساب توفير بنك الأهلي بنجاح</p>
+        <span class="time">منذ ساعة واحدة</span>
+      </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="activity green">
+      <div class="icon">
+        <img src="images/icons/credit-card-solid-full-green.png" alt="">
+      </div>
+      <div class="content">
+        <div class="row-top">
+          <h4>إضافة بطاقة جديدة</h4>
+          <span class="tag">بطاقة</span>
+        </div>
+
+        <p>تمت إضافة بطاقة Visa الجديدة ****2847</p>
+        <span class="time">منذ 3 ساعات</span>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#" class="view-all">عرض جميع الأنشطة (23)</a>
+</div>
+
+<!-- transaction -->
+<div class="container">
+<div class="transaction-header">
+    <h3>المعاملات الأخيرة</h3>
+    <div class="view-all-bills">
+      <span class="view-all-bill">عرض الكل</span>
+      <svg class=" arrow svg-inline--fa fa-chevron-left text-xs" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path></svg>
+    </div>
+  </div>
+  <!-- Header -->
+  <div class="grid header">
+    <div>المعاملة</div>
+    <div>الفئة</div>
+    <div>التاريخ</div>
+    <div>الحالة</div>
+    <div>المبلغ</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/avatar-2.jpg" alt="user">
+      <div>
+        <p>محمود النجار</p>
+        <span>تحويل أموال</span>
+      </div>
+    </div>
+    <div class="tag income">
+    <svg class="svg-inline--fa fa-arrow-down w-3 h-3 ml-1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg=""><path fill="currentColor" d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg>      
+    دخل
+    </div>
+    <div class="date">14 أكتوبر 2025</div>
+    <div class="status done">مكتمل</div>
+    <div class="amount plus">+350 جنيه</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img class="resteurant" src="images/icons/utensils-solid-full.png" alt="user">
+      <div>
+        <p>Meat moot مطعم</p>
+        <span>دفع مطعم</span>
+      </div>
+    </div>
+    <div class="tag food">
+      <svg class="svg-inline--fa fa-utensils w-3 h-3 ml-1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="utensils" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M416 0C400 0 288 32 288 176V288c0 35.3 28.7 64 64 64h32V480c0 17.7 14.3 32 32 32s32-14.3 32-32V352 240 32c0-17.7-14.3-32-32-32zM64 16C64 7.8 57.9 1 49.7 .1S34.2 4.6 32.4 12.5L2.1 148.8C.7 155.1 0 161.5 0 167.9c0 45.9 35.1 83.6 80 87.7V480c0 17.7 14.3 32 32 32s32-14.3 32-32V255.6c44.9-4.1 80-41.8 80-87.7c0-6.4-.7-12.8-2.1-19.1L191.6 12.5c-1.8-8-9.3-13.3-17.4-12.4S160 7.8 160 16V150.2c0 5.4-4.4 9.8-9.8 9.8c-5.1 0-9.3-3.9-9.8-9L127.9 14.6C127.2 6.3 120.3 0 112 0s-15.2 6.3-15.9 14.6L83.7 151c-.5 5.1-4.7 9-9.8 9c-5.4 0-9.8-4.4-9.8-9.8V16zm48.3 152l-.3 0-.3 0 .3-.7 .3 .7z"></path></svg>
+      طعام
+    </div>
+    <div class="date">14 أكتوبر 2025</div>
+    <div class="status done">مكتمل</div>
+    <div class="amount minus">-2200 جنيه</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img class="cart-shopping" src="images/icons/cart-shopping-solid-full-blue.png" alt="user">
+      <div>
+        <p>مشتريات Amazon</p>
+        <span>تسوق إلكتروني</span>
+      </div>
+    </div>
+
+    <div class="tag shop">
+      <svg class="svg-inline--fa fa-cart-shopping w-3 h-3 ml-1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="cart-shopping" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M0 24C0 10.7 10.7 0 24 0H69.5c22 0 41.5 12.8 50.6 32h411c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3H170.7l5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5H488c13.3 0 24 10.7 24 24s-10.7 24-24 24H199.7c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5H24C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"></path></svg>
+      تسوق
+    </div>
+
+    <div class="date">13 أكتوبر، 2025</div>
+
+    <div class="status done">مكتمل</div>
+
+    <div class="amount minus">-1250 جنية</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/avatar-1.jpg" alt="user">
+      <div>
+        <p>عمر المهدي</p>
+        <span>دفع فاتورة مقسمة</span>
+      </div>
+    </div>
+
+    <div class="tag receit">
+      <svg class="svg-inline--fa fa-users w-3 h-3 ml-1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="users" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor" d="M144 0a80 80 0 1 1 0 160A80 80 0 1 1 144 0zM512 0a80 80 0 1 1 0 160A80 80 0 1 1 512 0zM0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96c-.2 0-.4 0-.7 0H21.3C9.6 320 0 310.4 0 298.7zM405.3 320c-.2 0-.4 0-.7 0c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7C592.2 192 640 239.8 640 298.7c0 11.8-9.6 21.3-21.3 21.3H405.3zM224 224a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zM128 485.3C128 411.7 187.7 352 261.3 352H378.7C452.3 352 512 411.7 512 485.3c0 14.7-11.9 26.7-26.7 26.7H154.7c-14.7 0-26.7-11.9-26.7-26.7z"></path></svg>
+      فاتورة مقسمة
+    </div>
+
+    <div class="date">13 أكتوبر، 2025</div>
+
+    <div class="status done">مكتمل</div>
+
+    <div class="amount minus">-1400 جنية</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/avatar-3.jpg" alt="user">
+      <div>
+        <p>محمد عوض</p>
+        <span>دفع عمل حر</span>
+      </div>
+    </div>
+
+    <div class="tag work">
+      <svg class="svg-inline--fa fa-briefcase w-3 h-3 ml-1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="briefcase" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M184 48H328c4.4 0 8 3.6 8 8V96H176V56c0-4.4 3.6-8 8-8zm-56 8V96H64C28.7 96 0 124.7 0 160v96H192 320 512V160c0-35.3-28.7-64-64-64H384V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zM512 288H320v32c0 17.7-14.3 32-32 32H224c-17.7 0-32-14.3-32-32V288H0V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V288z"></path></svg>
+      عمل
+    </div>
+
+    <div class="date">12 أكتوبر، 2025</div>
+
+    <div class="status done">مكتمل</div>
+
+    <div class="amount plus">+2500 جنية</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/icons/gas-pump-solid-full.png" alt="user">
+      <div>
+        <p>محطة وقود Shell</p>
+        <span>شراء وقود</span>
+      </div>
+    </div>
+
+    <div class="tag gas">
+      <svg class="svg-inline--fa fa-gas-pump text-red-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="gas-pump" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M32 64C32 28.7 60.7 0 96 0H256c35.3 0 64 28.7 64 64V256h8c48.6 0 88 39.4 88 88v32c0 13.3 10.7 24 24 24s24-10.7 24-24V222c-27.6-7.1-48-32.2-48-62V96L384 64c-8.8-8.8-8.8-23.2 0-32s23.2-8.8 32 0l77.3 77.3c12 12 18.7 28.3 18.7 45.3V168v24 32V376c0 39.8-32.2 72-72 72s-72-32.2-72-72V344c0-22.1-17.9-40-40-40h-8V448c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32V64zM96 80v96c0 8.8 7.2 16 16 16H240c8.8 0 16-7.2 16-16V80c0-8.8-7.2-16-16-16H112c-8.8 0-16 7.2-16 16z"></path></svg>
+      مواصلات
+    </div>
+
+    <div class="date">12 أكتوبر، 2025</div>
+
+    <div class="status waiting">معلق</div>
+
+    <div class="amount minus">-700 جنيه</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/icons/heart-solid-full-(2).png" alt="user">
+      <div>
+        <p>اشتراك Netflix</p>
+        <span>اشتراك شهري</span>
+      </div>
+    </div>
+
+    <div class="tag entertainment">
+      <svg class="svg-inline--fa fa-film text-indigo-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="film" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M0 96C0 60.7 28.7 32 64 32H448c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V96zM48 368v32c0 8.8 7.2 16 16 16H96c8.8 0 16-7.2 16-16V368c0-8.8-7.2-16-16-16H64c-8.8 0-16 7.2-16 16zm368-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V368c0-8.8-7.2-16-16-16H416zM48 240v32c0 8.8 7.2 16 16 16H96c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16H64c-8.8 0-16 7.2-16 16zm368-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16H416zM48 112v32c0 8.8 7.2 16 16 16H96c8.8 0 16-7.2 16-16V112c0-8.8-7.2-16-16-16H64c-8.8 0-16 7.2-16 16zM416 96c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V112c0-8.8-7.2-16-16-16H416zM160 128v64c0 17.7 14.3 32 32 32H320c17.7 0 32-14.3 32-32V128c0-17.7-14.3-32-32-32H192c-17.7 0-32 14.3-32 32zm32 160c-17.7 0-32 14.3-32 32v64c0 17.7 14.3 32 32 32H320c17.7 0 32-14.3 32-32V320c0-17.7-14.3-32-32-32H192z"></path></svg>      
+      ترفيه
+    </div>
+
+    <div class="date">11 أكتوبر، 2025</div>
+
+    <div class="status done">مكتمل</div>
+
+    <div class="amount minus">-780 جنيه</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/icons/dumbbell-solid-full.png" alt="user">
+      <div>
+        <p>نادي FitLife</p>
+        <span>عضوية شهرية</span>
+      </div>
+    </div>
+
+    <div class="tag health">
+      <svg class="svg-inline--fa fa-dumbbell text-cyan-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="dumbbell" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor" d="M96 64c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32V224v64V448c0 17.7-14.3 32-32 32H128c-17.7 0-32-14.3-32-32V384H64c-17.7 0-32-14.3-32-32V288c-17.7 0-32-14.3-32-32s14.3-32 32-32V160c0-17.7 14.3-32 32-32H96V64zm448 0v64h32c17.7 0 32 14.3 32 32v64c17.7 0 32 14.3 32 32s-14.3 32-32 32v64c0 17.7-14.3 32-32 32H544v64c0 17.7-14.3 32-32 32H480c-17.7 0-32-14.3-32-32V288 224 64c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32zM416 224v64H224V224H416z"></path></svg>
+      صحة
+    </div>
+
+    <div class="date">10 أكتوبر، 2025</div>
+
+    <div class="status done">مكتمل</div>
+
+    <div class="amount minus">-500 جنيه</div>
+  </div>
+
+  <!-- Row -->
+  <div class="grid row">
+    <div class="transaction">
+      <img src="images/icons/graduation-cap-solid-full.png" alt="user">
+      <div>
+        <p>كورس Jonas</p>
+        <span>دورة تدريبية</span>
+      </div>
+    </div>
+
+    <div class="tag edu">
+      <svg class="svg-inline--fa fa-graduation-cap text-emerald-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="graduation-cap" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor" d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9v28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5V291.9c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"></path></svg>
+      تعليم
+    </div>
+
+    <div class="date">9 أكتوبر، 2025</div>
+
+    <div class="status done">مكتمل</div>
+
+    <div class="amount minus">-250 جنيه</div>
+  </div>
+
+
+</div>
+
+
+<div class="bills-card">
+  <div class="bills-header">
+    <h3>الفواتير الشهرية</h3>
+    <div class="view-all-bills">
+      <span class="view-all-bill">عرض الكل</span>
+      <svg class=" arrow svg-inline--fa fa-chevron-left text-xs" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path></svg>
+    </div>
+  </div>
+  <div class="bills-total">
+    <h2>1920 جنيه</h2>
+    <p>إجمالي الفواتير الشهرية</p>
+  </div>
+
+  <div class="bills-grid">
+    <div class="bill">
+      <div class="icon blue">
+        <img src="images/icons/wifi-solid-full.png" alt="icon">
+      </div>
+      <span>إنترنت</span>
+      <p class="money">450 جنيه</p>
+      <p class="due red">يستحق في 3 أيام</p>
+    </div>
+
+    <div class="bill">
+      <div class="icon yellow">
+        <img src="images/icons/bolt-solid-full.png" alt="icon">
+      </div>
+      <span>كهرباء</span>
+      <p class="money">400 جنيه</p>
+      <p class="due red">يستحق في 5 أيام</p>
+    </div>
+
+    <div class="bill">
+      <div class="icon green">
+        <img src="images/icons/phone-solid-full.png" alt="">
+      </div>
+      <span>هاتف</span>
+      <p class="money">290 جنيه</p>
+      <p class="due green-text">يستحق في 10 أيام</p>
+    </div>
+
+    <div class="bill">
+      <div class="icon red-bg">
+        <img src="images/icons/tv-solid-full-red.png" alt="icon">
+      </div>
+      <span>Netflix</span>
+      <p class="money">780 جنيه</p>
+      <p class="due">يستحق في 15 يوم</p>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="dashboard-bottom">
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="box balance">
+      <div class="balance-header">
+        <h3>نظرة عامة على الميزانية</h3>
+        <div class="view-all-details">
+        <span class="view-all-details">التفاصيل </span>
+        <svg class=" arrow svg-inline--fa fa-chevron-left text-xs" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path></svg>
+        </div>
+      </div>
+
+      <div class="total-budget">
+        <div class="total-budget-top">
+          <h4>إجمالي الميزانية</h4>
+          <span>المتبقي</span>
+          <p class="total">10000 جنية</p>
+          <p class="remain">1750 جنية</p>
+        </div>
+        <div class="total-budget-bottom">
+          <p class="used">المستخدم: 8250 جنية</p>
+          <p class="used-percent">82.5%</p>
+        </div>
+        <div class="bar">
+          <div class="bar-fill"></div>
+        </div>
+      </div>
+      
+      <!-- box 1 -->
+<div class="box item">
+          <div class="entertain">
+            <div class="entertain-top">
+              <svg class="svg-inline--fa fa-film text-indigo-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="film" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M0 96C0 60.7 28.7 32 64 32H448c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V96zM48 368v32c0 8.8 7.2 16 16 16H96c8.8 0 16-7.2 16-16V368c0-8.8-7.2-16-16-16H64c-8.8 0-16 7.2-16 16zm368-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V368c0-8.8-7.2-16-16-16H416zM48 240v32c0 8.8 7.2 16 16 16H96c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16H64c-8.8 0-16 7.2-16 16zm368-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16H416zM48 112v32c0 8.8 7.2 16 16 16H96c8.8 0 16-7.2 16-16V112c0-8.8-7.2-16-16-16H64c-8.8 0-16 7.2-16 16zM416 96c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V112c0-8.8-7.2-16-16-16H416zM160 128v64c0 17.7 14.3 32 32 32H320c17.7 0 32-14.3 32-32V128c0-17.7-14.3-32-32-32H192c-17.7 0-32 14.3-32 32zm32 160c-17.7 0-32 14.3-32 32v64c0 17.7 14.3 32 32 32H320c17.7 0 32-14.3 32-32V320c0-17.7-14.3-32-32-32H192z"></path></svg>        
+              <h5>ترفيه</h5>
+              <span>750 جنية</span>
+            </div>
+            <div class="entertain-bottom">
+              <p class="budget">الميزانية: 1500 جنية</p>
+              <p class="budget-remain">متبقي 50%</p>
+            </div>
+            <div class="bar">
+            <div class="bar-fill-entertain"></div>
+          </div>
+          </div>
+          
+        </div>
+
+        <!-- box 2 -->
+         <div class="box item">
+          <div class="entertain">
+            <div class="entertain-top receipt">
+              <svg class="svg-inline--fa fa-file-invoice-dollar text-red-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="file-invoice-dollar" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg=""><path fill="currentColor" d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM64 80c0-8.8 7.2-16 16-16h64c8.8 0 16 7.2 16 16s-7.2 16-16 16H80c-8.8 0-16-7.2-16-16zm0 64c0-8.8 7.2-16 16-16h64c8.8 0 16 7.2 16 16s-7.2 16-16 16H80c-8.8 0-16-7.2-16-16zm128 72c8.8 0 16 7.2 16 16v17.3c8.5 1.2 16.7 3.1 24.1 5.1c8.5 2.3 13.6 11 11.3 19.6s-11 13.6-19.6 11.3c-11.1-3-22-5.2-32.1-5.3c-8.4-.1-17.4 1.8-23.6 5.5c-5.7 3.4-8.1 7.3-8.1 12.8c0 3.7 1.3 6.5 7.3 10.1c6.9 4.1 16.6 7.1 29.2 10.9l.5 .1 0 0 0 0c11.3 3.4 25.3 7.6 36.3 14.6c12.1 7.6 22.4 19.7 22.7 38.2c.3 19.3-9.6 33.3-22.9 41.6c-7.7 4.8-16.4 7.6-25.1 9.1V440c0 8.8-7.2 16-16 16s-16-7.2-16-16V422.2c-11.2-2.1-21.7-5.7-30.9-8.9l0 0c-2.1-.7-4.2-1.4-6.2-2.1c-8.4-2.8-12.9-11.9-10.1-20.2s11.9-12.9 20.2-10.1c2.5 .8 4.8 1.6 7.1 2.4l0 0 0 0 0 0c13.6 4.6 24.6 8.4 36.3 8.7c9.1 .3 17.9-1.7 23.7-5.3c5.1-3.2 7.9-7.3 7.8-14c-.1-4.6-1.8-7.8-7.7-11.6c-6.8-4.3-16.5-7.4-29-11.2l-1.6-.5 0 0c-11-3.3-24.3-7.3-34.8-13.7c-12-7.2-22.6-18.9-22.7-37.3c-.1-19.4 10.8-32.8 23.8-40.5c7.5-4.4 15.8-7.2 24.1-8.7V232c0-8.8 7.2-16 16-16z"></path></svg>              
+              <h5>فواتير</h5>
+              <span>2000 جنية</span>
+            </div>
+            <div class="entertain-bottom">
+              <p class="budget">الميزانية: 2000 جنية</p>
+              <p class="receit-remain">مستخدم 100%</p>
+            </div>
+            <div class="bar">
+            <div class="bar-fill-receit"></div>
+          </div>
+          </div>
+        </div>
+         
+
+        <!-- box 3 -->
+         <div class="box item">
+          <div class="entertain">
+            <div class="entertain-top care">
+              <svg class="svg-inline--fa fa-heart text-pink-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="heart" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"></path></svg>              
+              <h5>العناية الشخصية</h5>
+              <span>1200 جنية</span>
+            </div>
+            <div class="entertain-bottom">
+              <p class="budget">الميزانية: 1500 جنية</p>
+              <p class="care-remain">متبقي 20%</p>
+            </div>
+            <div class="bar">
+            <div class="bar-fill-care"></div>
+          </div>
+          </div>
+        </div>
+
+
+         <!-- box 4 -->
+         <div class="box item">
+          <div class="entertain">
+            <div class="entertain-top essentials">
+              <svg class="svg-inline--fa fa-cart-shopping text-green-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="cart-shopping" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M0 24C0 10.7 10.7 0 24 0H69.5c22 0 41.5 12.8 50.6 32h411c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3H170.7l5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5H488c13.3 0 24 10.7 24 24s-10.7 24-24 24H199.7c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5H24C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"></path></svg> 
+              <h5>مستلزمات المنزل</h5>             
+              <span>4300 جنية</span>
+            </div>
+            <div class="entertain-bottom">
+              <p class="budget">الميزانية: 5000 جنية</p>
+              <p class="essentials-remain">متبقي 14%</p>
+            </div>
+            <div class="bar">
+            <div class="bar-fill-essentials"></div>
+          </div>
+          </div>
+        </div>
+
+    </div>
+    </div>
+
+   
+
+  <!-- CENTER -->
+  <div class="center">
+
+    <div class="box chart">
+      <div class="chart-header">
+        <h3>الدخل مقابل المصروفات</h3>
+        <div class="view-all-details">
+          <span class="view-all-details">التحليل </span>
+          <svg class="arrow svg-inline--fa fa-chevron-left text-xs" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path></svg>
+        </div>
+    </div>
+
+    <div class="bars-summery">
+      <div class="green-square">
+        <p>الدخل</p>
+      </div>
+      <div class="red-square">
+        <p>المصروفات</p>
+      </div>
+    </div>
+
+    <div class="bars">
+      <div class="bar-one">
+        <div class="green-bar one">
+          <span class="tooltiptext">Income: $950</span>
+        </div>
+        <div class="red-bar one">
+          <span class="tooltiptext">Expences: $420</span>
+        </div>
+      </div>
+      <div class="bar-two">
+        <div class="green-bar two">
+          <span class="tooltiptext">Income: $980</span>
+        </div>
+        <div class="red-bar two">
+          <span class="tooltiptext">Expences: $450</span>
+        </div>
+      </div>
+      <div class="bar-three">
+        <div class="green-bar three">
+          <span class="tooltiptext">Income: $920</span>
+        </div>
+        <div class="red-bar three">
+          <span class="tooltiptext">Expences: $380</span>
+        </div>
+      </div>
+      <div class="bar-four">
+        <div class="green-bar four">
+          <span class="tooltiptext">Income: $964</span>
+        </div>
+        <div class="red-bar four">
+          <span class="tooltiptext">Expences: $450</span>
+        </div>
+      </div>
+    </div>
+    <div class="bar-desc">
+        <p>الأسبوع 1</p>
+        <p>الأسبوع 2</p>
+        <p>الأسبوع 3</p>
+        <p>الأسبوع 4</p>
+      </div>
+
+    </div>
+
+    <div class="box accounts">
+      <div class="chart-header">
+        <h3>ملخص الحساب</h3>
+        <div class="view-all-details">
+          <span class="view-all-details">التفاصيل</span>
+          <svg class="arrow svg-inline--fa fa-chevron-left text-xs" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path></svg>
+        </div>
+      </div>
+
+      <!-- box 1 -->
+      <div class="box">
+          <div class="current-account">
+            <div class="icon bank">
+              <img src="./images/icons/building-columns-solid-full.png" alt="icon">              
+            </div>
+            <div class="acc-desc">
+              <h5>حساب جاري</h5>
+              <span>بنك مصر [•••• 4532]</span>
+            </div>
+            <span>8,450 جنية</span>
+          </div>
+          </div>
+          
+
+          <!-- box 2 -->
+      <div class="box">
+          <div class="current-account">
+            <div class="icon biggy">
+              <svg class="svg-inline--fa fa-piggy-bank text-green-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="piggy-bank" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M400 96l0 .7c-5.3-.4-10.6-.7-16-.7H256c-16.5 0-32.5 2.1-47.8 6c-.1-2-.2-4-.2-6c0-53 43-96 96-96s96 43 96 96zm-16 32c3.5 0 7 .1 10.4 .3c4.2 .3 8.4 .7 12.6 1.3C424.6 109.1 450.8 96 480 96h11.5c10.4 0 18 9.8 15.5 19.9l-13.8 55.2c15.8 14.8 28.7 32.8 37.5 52.9H544c17.7 0 32 14.3 32 32v96c0 17.7-14.3 32-32 32H512c-9.1 12.1-19.9 22.9-32 32v64c0 17.7-14.3 32-32 32H416c-17.7 0-32-14.3-32-32V448H256v32c0 17.7-14.3 32-32 32H192c-17.7 0-32-14.3-32-32V416c-34.9-26.2-58.7-66.3-63.2-112H68c-37.6 0-68-30.4-68-68s30.4-68 68-68h4c13.3 0 24 10.7 24 24s-10.7 24-24 24H68c-11 0-20 9-20 20s9 20 20 20H99.2c12.1-59.8 57.7-107.5 116.3-122.8c12.9-3.4 26.5-5.2 40.5-5.2H384zm64 136a24 24 0 1 0 -48 0 24 24 0 1 0 48 0z"></path></svg>            
+            </div>
+            <div class="acc-desc">
+              <h5>حساب التوفير</h5>
+              <span>بنك مصر [•••• 8901]</span>
+            </div>
+            <span>297,540 جنية</span>
+          </div>
+          </div>
+
+
+            <!-- box 3 -->
+      <div class="box">
+          <div class="current-account">
+            <div class="icon card-credit">
+              <svg class="svg-inline--fa fa-credit-card text-purple-600" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="credit-card" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M64 32C28.7 32 0 60.7 0 96v32H576V96c0-35.3-28.7-64-64-64H64zM576 224H0V416c0 35.3 28.7 64 64 64H512c35.3 0 64-28.7 64-64V224zM112 352h64c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm112 16c0-8.8 7.2-16 16-16H368c8.8 0 16 7.2 16 16s-7.2 16-16 16H240c-8.8 0-16-7.2-16-16z"></path></svg>
+            </div>
+            <div class="acc-desc">
+              <h5>بطاقة ائتمان</h5>
+              <span>متاح: 1,850 جنية من 2,500 جنية</span>
+            </div>
+            <span class="negative">- 6,000 جنية</span>
+          </div>
+          </div>
+      </div>
+
+
+      
+    </div>
+
+
+    <!-- LEFT -->
+  <div class="left">
+    <div class="cards-box">
+      <div class="cards-header">
+        <h3>وسائل الدفع</h3>
+        <div class="view-all-details">
+          <span class="view-all-details">إدارة</span>
+          <svg class="arrow svg-inline--fa fa-chevron-left text-xs" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path></svg>
+        </div>
+      </div>
+ <div class="cards-grid">
+    <!-- VISA Card -->
+    <div class="card-flip visa">
+      <div class="card-inner">
+        <div class="card-front bg-indigo">
+          <div class="primary-badge">أساسية</div>
+          <div class="card-header">
+            <div class="chip"></div>
+            <i class="fa-brands fa-cc-visa"></i>
+          </div>
+          <p style="color: white;" class="card-number">•••• •••• •••• 4532</p>
+          <div class="card-info">
+            <div>
+              <p style="color: white;" class="label">حامل البطاقة</p>
+              <p style="color: white;">سيف أسامة</p>
+            </div>
+            <div>
+              <p style="color: white;" class="label">تنتهي</p>
+              <p style="color: white;">12/26</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-back">
+          <div class="mag-stripe"></div>
+          <div style="color: white;" class="microprint">توقيع معتمد - غير صالحة بدون توقيع</div>
+          <div class="signature">
+            <div class="scribble"></div>
+            <div class="last4">4532</div>
+          </div>
+          <div class="cvv">
+            <span style="color: white;">CVV</span>
+            <div class="cvv-box">123</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- MasterCard -->
+    <div class="card-flip mc">
+      <div class="card-inner">
+        <div class="card-front bg-rose">
+          <div class="card-header">
+            <div class="chip"></div>
+            <i class="fa-brands fa-cc-mastercard"></i>
+          </div>
+          <p style="color: white;"  class="card-number">•••• •••• •••• 8901</p>
+          <div class="card-info">
+            <div>
+              <p style="color: white;" class="label">حامل البطاقة</p>
+              <p style="color: white;">سيف أسامة</p>
+            </div>
+            <div>
+              <p style="color: white;" class="label">تنتهي</p>
+              <p style="color: white;">08/27</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-back">
+          <div class="mag-stripe"></div>
+          <div style="color: white;" class="microprint">توقيع معتمد - غير صالحة بدون توقيع</div>
+          <div class="signature">
+            <div class="scribble"></div>
+            <div class="last4">8901</div>
+          </div>
+          <div class="cvv">
+            <span style="color: white;">CVV</span>
+            <div class="cvv-box">456</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- PayPal -->
+    <div class="card-flip">
+      <div class="card-inner">
+        <div class="card-front bg-blue">
+          <div class="card-header">
+            <div class="chip"></div>
+            <i class="fa-brands fa-paypal"></i>
+          </div>
+          <p style="color: white;" class="paypal-title">حساب PayPal</p>
+          <div class="card-info">
+            <div>
+              <p style="color: white;" class="label">الإيميل</p>
+              <p style="color: white;">seif@example.com</p>
+            </div>
+            <div>
+              <p  style="color: white;" class="label">الحالة</p>
+              <p style="color: white;" class="verified">موثق</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-back">
+          <div class="mag-stripe"></div>
+          <div style="color: white;" class="microprint">توقيع معتمد - غير صالحة بدون توقيع</div>
+          <div class="signature">
+            <div style="color: white;" class="scribble"></div>
+            <div  class="last4">PP01</div>
+          </div>
+          <div class="cvv">
+            <span style="color: white;">ID</span>
+            <div  class="cvv-box">PP-01</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    </div>
+
+  </div>
+  </div>
+
+  
+
+  
+
+    </div>
+
+
+
+</body>
+</html>
